@@ -240,3 +240,9 @@ docs/                      the two preview PNGs
 - One channel per instance. Run a second copy with its own `.env` (and `DATA_DIR`) for a second channel.
 - Nothing is edited after posting: if a quest's orbs or end date change, the old message stays as sent.
 - `data/seen.json` is the only state. Delete it to make the bot treat every live quest as new.
+## Thanks
+
+Thanks to everyone who helped with this bot:
+
+- [@fozo-code](https://github.com/fozo-code) for the bot and the quest cards
+- [@melajmy1-hub](https://github.com/melajmy1-hub) for adding the acknowledgments to this README
