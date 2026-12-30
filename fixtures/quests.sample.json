@@ -1,0 +1,450 @@
+[
+ {
+  "id": "1580236881910694008",
+  "config": {
+   "id": "1580236881910694008",
+   "config_version": 2,
+   "starts_at": "2026-12-17T13:00:00+00:00",
+   "expires_at": "2026-12-31T01:00:00+00:00",
+   "features": [
+    15
+   ],
+   "application": {
+    "link": "https://store.steampowered.com/app/1943950/Escape_the_Backrooms/",
+    "id": "1162085521816813721",
+    "name": "Escape the Backrooms"
+   },
+   "assets": {
+    "hero": "quests/1580236881910694008/1580240375916929165.jpg",
+    "quest_bar_hero_blurhash": "Y0kKDILAeHded4aEZ3gu0PhEmw==",
+    "quest_bar_hero": "quests/1580236881910694008/1580240288394248242.jpg",
+    "quest_bar_hero_video": "quests/1580236881910694008/1580240042289397792_720.mp4",
+    "game_tile": "PLACEHOLDER",
+    "logotype": "PLACEHOLDER",
+    "game_tile_light": "quests/1580236881910694008/1580294256386642010.png",
+    "game_tile_dark": "quests/1580236881910694008/1580239670917337228.png",
+    "logotype_light": "quests/1580236881910694008/1580239799334338743.png",
+    "logotype_dark": "quests/1580236881910694008/1580239798889750628.png"
+   },
+   "colors": {
+    "primary": "#4752C4",
+    "secondary": "#000000"
+   },
+   "messages": {
+    "quest_name": "Escape the Backrooms",
+    "game_title": "Escape the Backrooms",
+    "game_publisher": "Secret Mode"
+   },
+   "task_config_v2": {
+    "tasks": {
+     "PLAY_ON_DESKTOP": {
+      "type": "PLAY_ON_DESKTOP",
+      "target": 900,
+      "applications": [
+       {
+        "id": "1162085521816813721"
+       }
+      ]
+     },
+     "PLAY_ON_XBOX": {
+      "type": "PLAY_ON_XBOX",
+      "target": 900,
+      "applications": [
+       {
+        "id": "1162085521816813721"
+       }
+      ],
+      "external_ids": [
+       "111111111111111111"
+      ]
+     },
+     "PLAY_ON_PLAYSTATION": {
+      "type": "PLAY_ON_PLAYSTATION",
+      "target": 900,
+      "applications": [
+       {
+        "id": "1162085521816813721"
+       }
+      ],
+      "external_ids": [
+       "111111111111111111"
+      ]
+     }
+    },
+    "join_operator": "or"
+   },
+   "rewards_config": {
+    "assignment_method": 1,
+    "rewards": [
+     {
+      "type": 4,
+      "sku_id": "1287881739531976815",
+      "messages": {
+       "name": "700 Orbs",
+       "name_with_article": "700 Orbs",
+       "redemption_instructions_by_platform": {
+        "0": "…"
+       }
+      },
+      "orb_quantity": 700,
+      "premium_orb_quantity": null
+     }
+    ],
+    "rewards_expire_at": "2027-01-30T01:00:00+00:00",
+    "platforms": [
+     0
+    ]
+   },
+   "share_policy": "shareable_everywhere",
+   "cta_config": {
+    "link": "https://store.steampowered.com/app/1943950/Escape_the_Backrooms/",
+    "button_label": "Play Now"
+   }
+  }
+ },
+ {
+  "id": "1580244351282585722",
+  "config": {
+   "id": "1580244351282585722",
+   "config_version": 2,
+   "starts_at": "2026-12-18T18:00:00+00:00",
+   "expires_at": "2026-12-31T01:00:00+00:00",
+   "features": [
+    15
+   ],
+   "application": {
+    "link": "https://disneydreamlightvalley.com/getnow",
+    "id": "545364944258990091",
+    "name": "Discord"
+   },
+   "assets": {
+    "hero": "quests/1580244351282585722/1580245067820441660.jpg",
+    "hero_video": "quests/1580244351282585722/1580922977304846479_720.mp4",
+    "quest_bar_hero_blurhash": "XxUGDIYHeIpypYeMmoAGgYUGuA==",
+    "quest_bar_hero": "quests/1580244351282585722/1580245149978468403.jpg",
+    "quest_bar_hero_video": "quests/1580244351282585722/1580922841451204690_720.mp4",
+    "game_tile": "PLACEHOLDER",
+    "logotype": "PLACEHOLDER",
+    "game_tile_light": "quests/1580244351282585722/1580244776245264445.png",
+    "game_tile_dark": "quests/1580244351282585722/1580244776245264445.png",
+    "logotype_light": "quests/1580244351282585722/1580244852443054191.png",
+    "logotype_dark": "quests/1580244351282585722/1580244852279476374.png"
+   },
+   "colors": {
+    "primary": "#4752C4",
+    "secondary": "#000000"
+   },
+   "messages": {
+    "quest_name": "Disney Dreamlight Valley",
+    "game_title": "Disney Dreamlight Valley",
+    "game_publisher": "Gameloft"
+   },
+   "task_config_v2": {
+    "tasks": {
+     "WATCH_VIDEO": {
+      "type": "WATCH_VIDEO",
+      "target": 29,
+      "assets": {
+       "video": {
+        "url": "quests/1580244351282585722/1580245573574070393_1080.mp4",
+        "width": 1920,
+        "height": 1080,
+        "thumbnail": "quests/1580244351282585722/1580246082926018801.png"
+       },
+       "video_low_res": {
+        "url": "quests/1580244351282585722/1580245573574070393_720.mp4",
+        "width": 1920,
+        "height": 1080,
+        "thumbnail": "quests/1580244351282585722/1580246082926018801.png"
+       },
+       "video_hls": {
+        "url": "quests/1580244351282585722/1580245573574070393.m3u8",
+        "width": 1920,
+        "height": 1080,
+        "thumbnail": "quests/1580244351282585722/1580246082926018801.png"
+       }
+      },
+      "messages": {
+       "video_title": "PLACEHOLDER"
+      }
+     },
+     "WATCH_VIDEO_ON_MOBILE": {
+      "type": "WATCH_VIDEO_ON_MOBILE",
+      "target": 29,
+      "assets": {
+       "video": {
+        "url": "quests/1580244351282585722/1580245573574070393_1080.mp4",
+        "width": 1920,
+        "height": 1080,
+        "thumbnail": "quests/1580244351282585722/1580246082926018801.png"
+       },
+       "video_low_res": {
+        "url": "quests/1580244351282585722/1580245573574070393_720.mp4",
+        "width": 1920,
+        "height": 1080,
+        "thumbnail": "quests/1580244351282585722/1580246082926018801.png"
+       },
+       "video_hls": {
+        "url": "quests/1580244351282585722/1580245573574070393.m3u8",
+        "width": 1920,
+        "height": 1080,
+        "thumbnail": "quests/1580244351282585722/1580246082926018801.png"
+       }
+      },
+      "messages": {
+       "video_title": "PLACEHOLDER"
+      }
+     }
+    },
+    "join_operator": "or"
+   },
+   "rewards_config": {
+    "assignment_method": 1,
+    "rewards": [
+     {
+      "type": 4,
+      "sku_id": "1287881739531976815",
+      "messages": {
+       "name": "200 Orbs",
+       "name_with_article": "200 Orbs",
+       "redemption_instructions_by_platform": {
+        "0": "…"
+       }
+      },
+      "orb_quantity": 200,
+      "premium_orb_quantity": 240
+     }
+    ],
+    "rewards_expire_at": "2027-01-30T01:00:00+00:00",
+    "platforms": [
+     0
+    ]
+   },
+   "share_policy": "shareable_everywhere",
+   "cta_config": {
+    "link": "https://disneydreamlightvalley.com/getnow",
+    "button_label": "Buy Now"
+   }
+  },
+  "preview": false
+ },
+ {
+  "id": "1570625271126818867",
+  "config": {
+   "id": "1570625271126818867",
+   "config_version": 2,
+   "starts_at": "2026-12-04T17:00:00+00:00",
+   "expires_at": "2027-01-01T01:00:00+00:00",
+   "features": [
+    15
+   ],
+   "application": {
+    "link": "https://hoyo.link/TfThzIDP7",
+    "id": "545364944258990091",
+    "name": "Discord"
+   },
+   "assets": {
+    "hero": "quests/1570625271126818867/1574251427738550272.jpg",
+    "quest_bar_hero_blurhash": "3NcJJIIOUHmqaFc0imUVgJgAWQ==",
+    "quest_bar_hero": "quests/1570625271126818867/1574251393341063268.jpg",
+    "quest_bar_hero_video": "quests/1570625271126818867/1575776966378791013_720.mp4",
+    "game_tile": "PLACEHOLDER",
+    "logotype": "PLACEHOLDER",
+    "game_tile_light": "quests/1570625271126818867/1574251330003017799.png",
+    "game_tile_dark": "quests/1570625271126818867/1574251330003017799.png",
+    "logotype_light": "quests/1570625271126818867/1574251146888093776.png",
+    "logotype_dark": "quests/1570625271126818867/1574251146770522242.png"
+   },
+   "colors": {
+    "primary": "#4752C4",
+    "secondary": "#000000"
+   },
+   "messages": {
+    "quest_name": "Petit Planet Official Launch",
+    "game_title": "Petit Planet",
+    "game_publisher": "HoYoverse"
+   },
+   "task_config_v2": {
+    "tasks": {
+     "WATCH_VIDEO_ON_MOBILE": {
+      "type": "WATCH_VIDEO_ON_MOBILE",
+      "target": 59,
+      "assets": {
+       "video": {
+        "url": "quests/1570625271126818867/1576995541106294916_1080.mp4",
+        "width": 607,
+        "height": 1080,
+        "thumbnail": "quests/1570625271126818867/1574251393341063268.jpg"
+       },
+       "video_low_res": {
+        "url": "quests/1570625271126818867/1576995541106294916_720.mp4",
+        "width": 607,
+        "height": 1080,
+        "thumbnail": "quests/1570625271126818867/1574251393341063268.jpg"
+       },
+       "video_hls": {
+        "url": "quests/1570625271126818867/1576995541106294916.m3u8",
+        "width": 607,
+        "height": 1080,
+        "thumbnail": "quests/1570625271126818867/1574251393341063268.jpg"
+       }
+      },
+      "messages": {
+       "video_title": "PLACEHOLDER"
+      }
+     }
+    },
+    "join_operator": "or"
+   },
+   "rewards_config": {
+    "assignment_method": 1,
+    "rewards": [
+     {
+      "type": 3,
+      "sku_id": "1578106176036409555",
+      "asset": "quests/1570625271126818867/1578107992648192070.mp4",
+      "asset_video": null,
+      "messages": {
+       "name": "Petit Planet: Oumuamua",
+       "name_with_article": "a Petit Planet: Oumuamua",
+       "redemption_instructions_by_platform": {
+        "0": "…"
+       }
+      },
+      "expires_at": "2027-03-01T01:00:00+00:00",
+      "expires_at_premium": null,
+      "expiration_mode": 3
+     }
+    ],
+    "rewards_expire_at": "2027-01-31T01:00:00+00:00",
+    "platforms": [
+     0
+    ]
+   },
+   "share_policy": "shareable_everywhere",
+   "cta_config": {
+    "android": {
+     "android_app_id": "com.HoYoverse.Planet"
+    },
+    "ios": {
+     "ios_app_id": "6776621908"
+    },
+    "link": "https://hoyo.link/TfThzIDP7",
+    "button_label": "Download"
+   }
+  },
+  "preview": false
+ },
+ {
+  "id": "1575022747086626938",
+  "config": {
+   "id": "1575022747086626938",
+   "config_version": 2,
+   "starts_at": "2026-12-16T04:00:00+00:00",
+   "expires_at": "2026-12-30T15:59:00+00:00",
+   "features": [
+    15
+   ],
+   "application": {
+    "link": "https://hoyo.link/GTTiyDiwP",
+    "id": "762434991303950386",
+    "name": "Genshin Impact"
+   },
+   "assets": {
+    "hero": "quests/1575022747086626938/1577193692740059267.jpg",
+    "quest_bar_hero_blurhash": "FNcNDIIId4mLZoh0iXeKoGcKaA==",
+    "quest_bar_hero": "quests/1575022747086626938/1577193649601519777.jpg",
+    "game_tile": "PLACEHOLDER",
+    "logotype": "PLACEHOLDER",
+    "game_tile_light": "quests/1575022747086626938/1575056170979299388.png",
+    "game_tile_dark": "quests/1575022747086626938/1575056170979299388.png",
+    "logotype_light": "quests/1575022747086626938/1575056377385197669.png",
+    "logotype_dark": "quests/1575022747086626938/1575056359576313936.png"
+   },
+   "colors": {
+    "primary": "#4752C4",
+    "secondary": "#000000"
+   },
+   "messages": {
+    "quest_name": "Genshin Impact Version 7.3",
+    "game_title": "Genshin Impact",
+    "game_publisher": "HoYoverse"
+   },
+   "task_config_v2": {
+    "tasks": {
+     "PLAY_ON_DESKTOP": {
+      "type": "PLAY_ON_DESKTOP",
+      "target": 900,
+      "applications": [
+       {
+        "id": "762434991303950386"
+       }
+      ]
+     },
+     "PLAY_ON_XBOX": {
+      "type": "PLAY_ON_XBOX",
+      "target": 900,
+      "applications": [
+       {
+        "id": "762434991303950386"
+       }
+      ],
+      "external_ids": [
+       "2053080068"
+      ]
+     },
+     "PLAY_ON_PLAYSTATION": {
+      "type": "PLAY_ON_PLAYSTATION",
+      "target": 900,
+      "applications": [
+       {
+        "id": "762434991303950386"
+       }
+      ],
+      "external_ids": [
+       "CUSA23681_00",
+       "CUSA25094_00",
+       "PPSA02562_00",
+       "CUSA23678_00",
+       "CUSA23946_00",
+       "PPSA02584_00",
+       "PPSA02585_00",
+       "CUSA25133_00"
+      ]
+     }
+    },
+    "join_operator": "or"
+   },
+   "rewards_config": {
+    "assignment_method": 1,
+    "rewards": [
+     {
+      "type": 1,
+      "sku_id": "1575022747086626939",
+      "asset": "quests/1575022747086626938/1576986052256604264.jpg",
+      "asset_video": null,
+      "messages": {
+       "name": "In-game Reward Bundle",
+       "name_with_article": "an In-game Reward Bundle",
+       "redemption_instructions_by_platform": {
+        "0": "…"
+       }
+      },
+      "approximate_count": null,
+      "redemption_link": "https://genshin.hoyoverse.com/gift"
+     }
+    ],
+    "rewards_expire_at": "2027-01-29T15:59:00+00:00",
+    "platforms": [
+     0
+    ]
+   },
+   "share_policy": "shareable_everywhere",
+   "cta_config": {
+    "link": "https://hoyo.link/GTTiyDiwP",
+    "button_label": "Play Now"
+   }
+  },
+  "preview": false
+ }
+]
