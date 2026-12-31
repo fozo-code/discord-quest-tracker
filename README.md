@@ -246,3 +246,5 @@ Thanks to everyone who helped with this bot:
 
 - [@fozo-code](https://github.com/fozo-code) for the bot and the quest cards
 - [@melajmy1-hub](https://github.com/melajmy1-hub) for adding the acknowledgments to this README
+
+thanks for <fozo-code>
